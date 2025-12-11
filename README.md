@@ -9,14 +9,14 @@
 
 ## 🔎 About Me
 - Role: **Intern** at **Prabha Technology**  
-- Focus: contributing to company projects, writing clean production-ready code, learning company processes and best practices.  
+- Focus: contributing to projects, writing clean code, learning processes and best practices.  
 - Location / Timezone: **India (IST)**
 
 ---
 
 ## 🧭 Current Responsibilities
-- Implement features and bug fixes for assigned office projects
-- Write and maintain unit/integration tests for code delivered
+- Implement features and learn for assigned projects
+- Write and maintain integration for code delivered
 - Create and update documentation and runbooks
 - Participate in code reviews and follow team's branching & guidelines
 
@@ -30,7 +30,6 @@
 ## 🔒 Notes & Compliance
 - This profile is intended for **official Prabha Technology contributions only**.  
 - I will not accept external sponsorships or public forks for proprietary company code without authorization.  
-- Private/company-sensitive data is never committed to public repos. If you see anything sensitive, please notify the DevOps team immediately.
 
 ---
 
